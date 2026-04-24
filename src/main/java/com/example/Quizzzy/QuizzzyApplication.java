@@ -8,6 +8,7 @@ public class QuizzzyApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(QuizzzyApplication.class, args);
+		System.out.println("Started");
 	}
 
 }
